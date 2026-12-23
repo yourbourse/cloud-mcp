@@ -1,0 +1,1280 @@
+{
+ "about": "Every Cloud API route a tool calls, recorded from the tests (tests/route_map.py). Do not edit: YB_UPDATE_ROUTE_MAP=1 python -m pytest writes it.",
+ "routes": [
+  {
+   "method": "POST",
+   "path": "/api/v1/config/access/pat",
+   "tools": [
+    "create_personal_access_token"
+   ]
+  },
+  {
+   "method": "POST",
+   "path": "/api/v1/config/bridge/all",
+   "tools": [
+    "export_bridge_profile",
+    "get_bridge_statuses",
+    "get_bridges",
+    "import_bridge_profile",
+    "reset_bridge_parameter",
+    "set_bridge_structured_parameter",
+    "set_bridge_symbol_mapping"
+   ]
+  },
+  {
+   "method": "POST",
+   "path": "/api/v1/config/bridge/hedging",
+   "tools": [
+    "get_bridge_hedging",
+    "set_bridge_hedging"
+   ]
+  },
+  {
+   "method": "PUT",
+   "path": "/api/v1/config/bridge/hedging",
+   "tools": [
+    "set_bridge_hedging"
+   ]
+  },
+  {
+   "method": "POST",
+   "path": "/api/v1/config/bridge/profile/all",
+   "tools": [
+    "apply_bridge_profile",
+    "export_bridge_profile",
+    "get_bridge_profiles",
+    "import_bridge_profile",
+    "reset_bridge_parameter",
+    "save_bridge_profile",
+    "set_bridge_structured_parameter",
+    "set_bridge_symbol_mapping"
+   ]
+  },
+  {
+   "method": "POST",
+   "path": "/api/v1/config/bridge/profile/configuration",
+   "tools": [
+    "get_bridge_configuration",
+    "reset_bridge_parameter",
+    "set_bridge_structured_parameter",
+    "set_bridge_symbol_mapping"
+   ]
+  },
+  {
+   "method": "POST",
+   "path": "/api/v1/config/bridge/profile/details",
+   "tools": [
+    "delete_bridge_parameter",
+    "discard_bridge_profile_changes",
+    "remove_bridge_symbol_liquidity_pool",
+    "set_bridge_symbol_liquidity_pool",
+    "update_bridge_parameter"
+   ]
+  },
+  {
+   "method": "POST",
+   "path": "/api/v1/config/bridge/profile/export",
+   "tools": [
+    "export_bridge_profile",
+    "import_bridge_profile"
+   ]
+  },
+  {
+   "method": "POST",
+   "path": "/api/v1/config/bridge/profile/import",
+   "tools": [
+    "import_bridge_profile"
+   ]
+  },
+  {
+   "method": "DELETE",
+   "path": "/api/v1/config/bridge/profile/parameter",
+   "tools": [
+    "delete_bridge_parameter"
+   ]
+  },
+  {
+   "method": "POST",
+   "path": "/api/v1/config/bridge/profile/parameter",
+   "tools": [
+    "update_bridge_parameter"
+   ]
+  },
+  {
+   "method": "DELETE",
+   "path": "/api/v1/config/bridge/profile/parameter/apply-max-spread-to-trades",
+   "tools": [
+    "delete_bridge_parameter"
+   ]
+  },
+  {
+   "method": "POST",
+   "path": "/api/v1/config/bridge/profile/parameter/apply-max-spread-to-trades/reset",
+   "tools": [
+    "reset_bridge_parameter"
+   ]
+  },
+  {
+   "method": "DELETE",
+   "path": "/api/v1/config/bridge/profile/parameter/apply-min-spread-to-trades",
+   "tools": [
+    "delete_bridge_parameter"
+   ]
+  },
+  {
+   "method": "DELETE",
+   "path": "/api/v1/config/bridge/profile/parameter/best-execution",
+   "tools": [
+    "delete_bridge_parameter"
+   ]
+  },
+  {
+   "method": "POST",
+   "path": "/api/v1/config/bridge/profile/parameter/dealers-overriding-prices",
+   "tools": [
+    "set_bridge_structured_parameter"
+   ]
+  },
+  {
+   "method": "DELETE",
+   "path": "/api/v1/config/bridge/profile/parameter/execution-delay",
+   "tools": [
+    "delete_bridge_parameter"
+   ]
+  },
+  {
+   "method": "POST",
+   "path": "/api/v1/config/bridge/profile/parameter/execution-delay",
+   "tools": [
+    "set_bridge_structured_parameter"
+   ]
+  },
+  {
+   "method": "DELETE",
+   "path": "/api/v1/config/bridge/profile/parameter/execution-price-band",
+   "tools": [
+    "delete_bridge_parameter"
+   ]
+  },
+  {
+   "method": "DELETE",
+   "path": "/api/v1/config/bridge/profile/parameter/liquidity-pool",
+   "tools": [
+    "delete_bridge_parameter",
+    "remove_bridge_symbol_liquidity_pool"
+   ]
+  },
+  {
+   "method": "POST",
+   "path": "/api/v1/config/bridge/profile/parameter/liquidity-pool",
+   "tools": [
+    "set_bridge_symbol_liquidity_pool"
+   ]
+  },
+  {
+   "method": "POST",
+   "path": "/api/v1/config/bridge/profile/parameter/liquidity-pool/reset",
+   "tools": [
+    "remove_bridge_symbol_liquidity_pool",
+    "reset_bridge_parameter"
+   ]
+  },
+  {
+   "method": "DELETE",
+   "path": "/api/v1/config/bridge/profile/parameter/price-band",
+   "tools": [
+    "delete_bridge_parameter"
+   ]
+  },
+  {
+   "method": "POST",
+   "path": "/api/v1/config/bridge/profile/parameter/price-band",
+   "tools": [
+    "set_bridge_structured_parameter"
+   ]
+  },
+  {
+   "method": "POST",
+   "path": "/api/v1/config/bridge/profile/parameter/price-band/reset",
+   "tools": [
+    "reset_bridge_parameter"
+   ]
+  },
+  {
+   "method": "DELETE",
+   "path": "/api/v1/config/bridge/profile/parameter/random-markup",
+   "tools": [
+    "delete_bridge_parameter"
+   ]
+  },
+  {
+   "method": "POST",
+   "path": "/api/v1/config/bridge/profile/parameter/random-markup",
+   "tools": [
+    "set_bridge_structured_parameter"
+   ]
+  },
+  {
+   "method": "POST",
+   "path": "/api/v1/config/bridge/profile/parameter/random-markup/reset",
+   "tools": [
+    "reset_bridge_parameter"
+   ]
+  },
+  {
+   "method": "POST",
+   "path": "/api/v1/config/bridge/profile/parameter/reset",
+   "tools": [
+    "reset_bridge_parameter"
+   ]
+  },
+  {
+   "method": "DELETE",
+   "path": "/api/v1/config/bridge/profile/parameter/spread-betting",
+   "tools": [
+    "delete_bridge_parameter"
+   ]
+  },
+  {
+   "method": "POST",
+   "path": "/api/v1/config/bridge/profile/parameter/spread-betting",
+   "tools": [
+    "set_bridge_structured_parameter"
+   ]
+  },
+  {
+   "method": "DELETE",
+   "path": "/api/v1/config/bridge/profile/parameter/symbol-mapping",
+   "tools": [
+    "delete_bridge_parameter"
+   ]
+  },
+  {
+   "method": "POST",
+   "path": "/api/v1/config/bridge/profile/parameter/symbol-mapping",
+   "tools": [
+    "set_bridge_symbol_mapping"
+   ]
+  },
+  {
+   "method": "POST",
+   "path": "/api/v1/config/bridge/profile/parameter/symbol-mapping/reset",
+   "tools": [
+    "reset_bridge_parameter"
+   ]
+  },
+  {
+   "method": "POST",
+   "path": "/api/v1/config/bridge/profile/parameter/vlp-account/reset",
+   "tools": [
+    "reset_bridge_parameter"
+   ]
+  },
+  {
+   "method": "DELETE",
+   "path": "/api/v1/config/bridge/profile/parameter/vlp-group",
+   "tools": [
+    "delete_bridge_parameter"
+   ]
+  },
+  {
+   "method": "POST",
+   "path": "/api/v1/config/bridge/profile/parameter/vlp-group",
+   "tools": [
+    "set_bridge_structured_parameter"
+   ]
+  },
+  {
+   "method": "POST",
+   "path": "/api/v1/config/bridge/profile/parameter/vlp-status",
+   "tools": [
+    "set_bridge_structured_parameter"
+   ]
+  },
+  {
+   "method": "POST",
+   "path": "/api/v1/config/bridge/profile/past-runs",
+   "tools": [
+    "get_bridge_profile_past_runs"
+   ]
+  },
+  {
+   "method": "DELETE",
+   "path": "/api/v1/config/bridge/profile/revision",
+   "tools": [
+    "discard_bridge_profile_changes"
+   ]
+  },
+  {
+   "method": "POST",
+   "path": "/api/v1/config/bridge/profile/revision",
+   "tools": [
+    "apply_bridge_profile",
+    "save_bridge_profile"
+   ]
+  },
+  {
+   "method": "POST",
+   "path": "/api/v1/config/bridge/profile/schedule",
+   "tools": [
+    "apply_bridge_profile"
+   ]
+  },
+  {
+   "method": "POST",
+   "path": "/api/v1/config/bridge/profile/schedule/result",
+   "tools": [
+    "get_bridge_profile_apply_result",
+    "import_bridge_profile"
+   ]
+  },
+  {
+   "method": "POST",
+   "path": "/api/v1/config/bridge/statuses",
+   "tools": [
+    "get_bridge_statuses"
+   ]
+  },
+  {
+   "method": "POST",
+   "path": "/api/v1/config/component-validation/results/latest",
+   "tools": [
+    "get_component_validation_results"
+   ]
+  },
+  {
+   "method": "DELETE",
+   "path": "/api/v1/config/coverage",
+   "tools": [
+    "unregister_coverage_plugin"
+   ]
+  },
+  {
+   "method": "POST",
+   "path": "/api/v1/config/coverage",
+   "tools": [
+    "register_coverage_plugin"
+   ]
+  },
+  {
+   "method": "POST",
+   "path": "/api/v1/config/coverage/all",
+   "tools": [
+    "get_coverage_plugins"
+   ]
+  },
+  {
+   "method": "POST",
+   "path": "/api/v1/config/coverage/configuration",
+   "tools": [
+    "set_coverage_configuration"
+   ]
+  },
+  {
+   "method": "POST",
+   "path": "/api/v1/config/coverage/configuration/details",
+   "tools": [
+    "get_coverage_configuration",
+    "set_coverage_configuration"
+   ]
+  },
+  {
+   "method": "POST",
+   "path": "/api/v1/config/coverage/details",
+   "tools": [
+    "get_coverage_plugins",
+    "unregister_coverage_plugin"
+   ]
+  },
+  {
+   "method": "POST",
+   "path": "/api/v1/config/coverage/link",
+   "tools": [
+    "link_coverage_plugin"
+   ]
+  },
+  {
+   "method": "POST",
+   "path": "/api/v1/config/coverage/settings/export",
+   "tools": [
+    "export_coverage_settings"
+   ]
+  },
+  {
+   "method": "POST",
+   "path": "/api/v1/config/coverage/settings/import",
+   "tools": [
+    "import_coverage_settings"
+   ]
+  },
+  {
+   "method": "DELETE",
+   "path": "/api/v1/config/coverage/unlink",
+   "tools": [
+    "unlink_coverage_plugin"
+   ]
+  },
+  {
+   "method": "PUT",
+   "path": "/api/v1/config/fix-session-set/account-id",
+   "tools": [
+    "set_fix_session_set_account_id"
+   ]
+  },
+  {
+   "method": "POST",
+   "path": "/api/v1/config/fix-session-set/all",
+   "tools": [
+    "get_fix_session_sets",
+    "set_fix_session_set_account_id"
+   ]
+  },
+  {
+   "method": "DELETE",
+   "path": "/api/v1/config/fix-session-set/profile",
+   "tools": [
+    "delete_fix_session_set_profile"
+   ]
+  },
+  {
+   "method": "POST",
+   "path": "/api/v1/config/fix-session-set/profile",
+   "tools": [
+    "rename_fix_session_set_profile"
+   ]
+  },
+  {
+   "method": "POST",
+   "path": "/api/v1/config/fix-session-set/profile/all",
+   "tools": [
+    "apply_fix_session_set_profile",
+    "clone_fix_session_set_profile",
+    "delete_fix_session_set_profile",
+    "discard_fix_session_set_profile_changes",
+    "export_fix_session_set_profile",
+    "get_fix_session_set_profiles",
+    "import_fix_session_set_profile",
+    "rename_fix_session_set_profile",
+    "reset_fix_session_set_parameter",
+    "reset_fix_session_set_profile",
+    "save_fix_session_set_profile",
+    "schedule_fix_session_set_profile",
+    "set_fix_session_set_structured_parameter",
+    "set_fix_session_set_symbol_source"
+   ]
+  },
+  {
+   "method": "POST",
+   "path": "/api/v1/config/fix-session-set/profile/clone",
+   "tools": [
+    "clone_fix_session_set_profile"
+   ]
+  },
+  {
+   "method": "POST",
+   "path": "/api/v1/config/fix-session-set/profile/configuration",
+   "tools": [
+    "get_fix_session_set_configuration",
+    "reset_fix_session_set_parameter",
+    "set_fix_session_set_structured_parameter",
+    "set_fix_session_set_symbol_source"
+   ]
+  },
+  {
+   "method": "POST",
+   "path": "/api/v1/config/fix-session-set/profile/details",
+   "tools": [
+    "delete_fix_session_set_parameter",
+    "get_fix_session_set_profile_details",
+    "import_fix_session_set_profile",
+    "reset_fix_session_set_profile",
+    "update_fix_session_set_parameter"
+   ]
+  },
+  {
+   "method": "POST",
+   "path": "/api/v1/config/fix-session-set/profile/export",
+   "tools": [
+    "export_fix_session_set_profile",
+    "import_fix_session_set_profile"
+   ]
+  },
+  {
+   "method": "POST",
+   "path": "/api/v1/config/fix-session-set/profile/import",
+   "tools": [
+    "import_fix_session_set_profile"
+   ]
+  },
+  {
+   "method": "DELETE",
+   "path": "/api/v1/config/fix-session-set/profile/parameter",
+   "tools": [
+    "delete_fix_session_set_parameter"
+   ]
+  },
+  {
+   "method": "POST",
+   "path": "/api/v1/config/fix-session-set/profile/parameter",
+   "tools": [
+    "update_fix_session_set_parameter"
+   ]
+  },
+  {
+   "method": "DELETE",
+   "path": "/api/v1/config/fix-session-set/profile/parameter/bid-markup",
+   "tools": [
+    "delete_fix_session_set_parameter"
+   ]
+  },
+  {
+   "method": "POST",
+   "path": "/api/v1/config/fix-session-set/profile/parameter/bid-markup/reset",
+   "tools": [
+    "reset_fix_session_set_parameter"
+   ]
+  },
+  {
+   "method": "DELETE",
+   "path": "/api/v1/config/fix-session-set/profile/parameter/execution-delay",
+   "tools": [
+    "delete_fix_session_set_parameter"
+   ]
+  },
+  {
+   "method": "POST",
+   "path": "/api/v1/config/fix-session-set/profile/parameter/execution-delay/reset",
+   "tools": [
+    "reset_fix_session_set_parameter"
+   ]
+  },
+  {
+   "method": "DELETE",
+   "path": "/api/v1/config/fix-session-set/profile/parameter/max-spread",
+   "tools": [
+    "delete_fix_session_set_parameter"
+   ]
+  },
+  {
+   "method": "POST",
+   "path": "/api/v1/config/fix-session-set/profile/parameter/min-spread/reset",
+   "tools": [
+    "reset_fix_session_set_parameter"
+   ]
+  },
+  {
+   "method": "DELETE",
+   "path": "/api/v1/config/fix-session-set/profile/parameter/price-band",
+   "tools": [
+    "delete_fix_session_set_parameter"
+   ]
+  },
+  {
+   "method": "POST",
+   "path": "/api/v1/config/fix-session-set/profile/parameter/price-band",
+   "tools": [
+    "set_fix_session_set_structured_parameter"
+   ]
+  },
+  {
+   "method": "POST",
+   "path": "/api/v1/config/fix-session-set/profile/parameter/price-band/reset",
+   "tools": [
+    "reset_fix_session_set_parameter"
+   ]
+  },
+  {
+   "method": "POST",
+   "path": "/api/v1/config/fix-session-set/profile/parameter/reset",
+   "tools": [
+    "reset_fix_session_set_parameter"
+   ]
+  },
+  {
+   "method": "DELETE",
+   "path": "/api/v1/config/fix-session-set/profile/parameter/source",
+   "tools": [
+    "delete_fix_session_set_parameter"
+   ]
+  },
+  {
+   "method": "POST",
+   "path": "/api/v1/config/fix-session-set/profile/parameter/source",
+   "tools": [
+    "set_fix_session_set_symbol_source"
+   ]
+  },
+  {
+   "method": "POST",
+   "path": "/api/v1/config/fix-session-set/profile/parameter/source/reset",
+   "tools": [
+    "reset_fix_session_set_parameter"
+   ]
+  },
+  {
+   "method": "DELETE",
+   "path": "/api/v1/config/fix-session-set/profile/parameter/virtual-liquidity-pools-routing-mapping",
+   "tools": [
+    "delete_fix_session_set_parameter"
+   ]
+  },
+  {
+   "method": "POST",
+   "path": "/api/v1/config/fix-session-set/profile/parameter/virtual-liquidity-pools-routing-mapping",
+   "tools": [
+    "set_fix_session_set_structured_parameter"
+   ]
+  },
+  {
+   "method": "POST",
+   "path": "/api/v1/config/fix-session-set/profile/parameter/virtual-liquidity-pools-routing-mapping/reset",
+   "tools": [
+    "reset_fix_session_set_parameter"
+   ]
+  },
+  {
+   "method": "POST",
+   "path": "/api/v1/config/fix-session-set/profile/past-runs",
+   "tools": [
+    "get_fix_session_set_past_runs"
+   ]
+  },
+  {
+   "method": "POST",
+   "path": "/api/v1/config/fix-session-set/profile/reset",
+   "tools": [
+    "reset_fix_session_set_profile"
+   ]
+  },
+  {
+   "method": "DELETE",
+   "path": "/api/v1/config/fix-session-set/profile/revision",
+   "tools": [
+    "discard_fix_session_set_profile_changes"
+   ]
+  },
+  {
+   "method": "POST",
+   "path": "/api/v1/config/fix-session-set/profile/revision",
+   "tools": [
+    "apply_fix_session_set_profile",
+    "save_fix_session_set_profile"
+   ]
+  },
+  {
+   "method": "DELETE",
+   "path": "/api/v1/config/fix-session-set/profile/schedule",
+   "tools": [
+    "delete_fix_session_set_schedule"
+   ]
+  },
+  {
+   "method": "POST",
+   "path": "/api/v1/config/fix-session-set/profile/schedule",
+   "tools": [
+    "apply_fix_session_set_profile",
+    "schedule_fix_session_set_profile"
+   ]
+  },
+  {
+   "method": "POST",
+   "path": "/api/v1/config/fix-session-set/profile/schedule-multiple",
+   "tools": [
+    "schedule_fix_session_set_profile"
+   ]
+  },
+  {
+   "method": "POST",
+   "path": "/api/v1/config/fix-session-set/profile/schedule/disable",
+   "tools": [
+    "set_fix_session_set_schedule_enabled"
+   ]
+  },
+  {
+   "method": "POST",
+   "path": "/api/v1/config/fix-session-set/profile/schedule/enable",
+   "tools": [
+    "set_fix_session_set_schedule_enabled"
+   ]
+  },
+  {
+   "method": "POST",
+   "path": "/api/v1/config/fix-session-set/profile/schedule/list",
+   "tools": [
+    "delete_fix_session_set_profile",
+    "delete_fix_session_set_schedule",
+    "get_fix_session_set_schedules",
+    "schedule_fix_session_set_profile",
+    "set_fix_session_set_schedule_enabled"
+   ]
+  },
+  {
+   "method": "POST",
+   "path": "/api/v1/config/fix-session-set/profile/schedule/result",
+   "tools": [
+    "get_fix_session_set_apply_result",
+    "import_fix_session_set_profile"
+   ]
+  },
+  {
+   "method": "POST",
+   "path": "/api/v1/config/fix-session/details",
+   "tools": [
+    "get_fix_session_details",
+    "set_fix_session_set_account_id"
+   ]
+  },
+  {
+   "method": "POST",
+   "path": "/api/v1/config/fix-session/hedging",
+   "tools": [
+    "get_fix_session_hedging",
+    "get_fix_session_hedging_v2",
+    "set_fix_session_hedging"
+   ]
+  },
+  {
+   "method": "PUT",
+   "path": "/api/v1/config/fix-session/hedging",
+   "tools": [
+    "set_fix_session_hedging"
+   ]
+  },
+  {
+   "method": "POST",
+   "path": "/api/v1/config/fix-session/maker",
+   "tools": [
+    "delete_liquidity_provider",
+    "export_lp_execution_timeouts",
+    "get_fix_sessions_by_maker",
+    "get_lp_execution_timeouts",
+    "import_lp_execution_timeouts",
+    "set_lp_execution_timeouts",
+    "update_lp_session_parameters"
+   ]
+  },
+  {
+   "method": "DELETE",
+   "path": "/api/v1/config/fix-session/parameter",
+   "tools": [
+    "delete_fix_session_parameter"
+   ]
+  },
+  {
+   "method": "POST",
+   "path": "/api/v1/config/fix-session/parameter",
+   "tools": [
+    "update_fix_session_parameter"
+   ]
+  },
+  {
+   "method": "POST",
+   "path": "/api/v1/config/fix-session/parameter/all",
+   "tools": [
+    "delete_fix_session_parameter",
+    "get_fix_session_parameters",
+    "update_fix_session_parameter"
+   ]
+  },
+  {
+   "method": "POST",
+   "path": "/api/v1/config/fix-session/taker",
+   "tools": [
+    "get_fix_session_details",
+    "get_fix_sessions_by_taker"
+   ]
+  },
+  {
+   "method": "POST",
+   "path": "/api/v1/config/floating-leverage/config",
+   "tools": [
+    "get_floating_leverage_config",
+    "set_floating_leverage_config",
+    "set_floating_leverage_rules"
+   ]
+  },
+  {
+   "method": "PUT",
+   "path": "/api/v1/config/floating-leverage/config",
+   "tools": [
+    "set_floating_leverage_config"
+   ]
+  },
+  {
+   "method": "POST",
+   "path": "/api/v1/config/floating-leverage/export",
+   "tools": [
+    "export_floating_leverage",
+    "set_floating_leverage_rules"
+   ]
+  },
+  {
+   "method": "POST",
+   "path": "/api/v1/config/floating-leverage/import",
+   "tools": [
+    "import_floating_leverage",
+    "set_floating_leverage_rules"
+   ]
+  },
+  {
+   "method": "DELETE",
+   "path": "/api/v1/config/floating-leverage/plugin",
+   "tools": [
+    "unregister_floating_leverage_plugin"
+   ]
+  },
+  {
+   "method": "POST",
+   "path": "/api/v1/config/floating-leverage/plugin",
+   "tools": [
+    "register_floating_leverage_plugin"
+   ]
+  },
+  {
+   "method": "POST",
+   "path": "/api/v1/config/floating-leverage/plugin/all",
+   "tools": [
+    "get_floating_leverage_plugins"
+   ]
+  },
+  {
+   "method": "POST",
+   "path": "/api/v1/config/floating-leverage/plugin/details",
+   "tools": [
+    "get_floating_leverage_plugin_details"
+   ]
+  },
+  {
+   "method": "POST",
+   "path": "/api/v1/config/floating-leverage/plugin/status",
+   "tools": [
+    "get_floating_leverage_plugins"
+   ]
+  },
+  {
+   "method": "POST",
+   "path": "/api/v1/config/floating-leverage/rule/force-update",
+   "tools": [
+    "force_update_floating_leverage_rule"
+   ]
+  },
+  {
+   "method": "POST",
+   "path": "/api/v1/config/floating-leverage/status",
+   "tools": [
+    "get_floating_leverage_status"
+   ]
+  },
+  {
+   "method": "POST",
+   "path": "/api/v1/config/liquidity-finder/search",
+   "tools": [
+    "find_liquidity_providers"
+   ]
+  },
+  {
+   "method": "POST",
+   "path": "/api/v1/config/liquidity-finder/symbols",
+   "tools": [
+    "find_lp_by_symbol"
+   ]
+  },
+  {
+   "method": "POST",
+   "path": "/api/v1/config/liquidity-provider",
+   "tools": [
+    "create_liquidity_provider"
+   ]
+  },
+  {
+   "method": "PUT",
+   "path": "/api/v1/config/liquidity-provider",
+   "tools": [
+    "update_liquidity_provider"
+   ]
+  },
+  {
+   "method": "POST",
+   "path": "/api/v1/config/liquidity-provider/all",
+   "tools": [
+    "delete_liquidity_provider",
+    "get_liquidity_providers",
+    "update_liquidity_provider"
+   ]
+  },
+  {
+   "method": "POST",
+   "path": "/api/v1/config/liquidity-provider/restart",
+   "tools": [
+    "restart_liquidity_provider"
+   ]
+  },
+  {
+   "method": "POST",
+   "path": "/api/v1/config/liquidity-provider/session/parameter/export",
+   "tools": [
+    "export_lp_session_parameters",
+    "update_lp_session_parameters"
+   ]
+  },
+  {
+   "method": "POST",
+   "path": "/api/v1/config/liquidity-provider/session/parameter/import",
+   "tools": [
+    "update_lp_session_parameters"
+   ]
+  },
+  {
+   "method": "POST",
+   "path": "/api/v1/config/liquidity-provider/start",
+   "tools": [
+    "start_liquidity_provider"
+   ]
+  },
+  {
+   "method": "POST",
+   "path": "/api/v1/config/liquidity-provider/statuses",
+   "tools": [
+    "delete_liquidity_provider",
+    "get_liquidity_provider_statuses",
+    "get_liquidity_providers"
+   ]
+  },
+  {
+   "method": "POST",
+   "path": "/api/v1/config/liquidity-provider/stop",
+   "tools": [
+    "stop_liquidity_provider"
+   ]
+  },
+  {
+   "method": "POST",
+   "path": "/api/v1/config/liquidity-provider/symbols",
+   "tools": [
+    "get_liquidity_provider_symbols",
+    "import_lp_symbols",
+    "set_lp_symbols",
+    "update_lp_symbols"
+   ]
+  },
+  {
+   "method": "PUT",
+   "path": "/api/v1/config/liquidity-provider/symbols",
+   "tools": [
+    "set_lp_symbols"
+   ]
+  },
+  {
+   "method": "POST",
+   "path": "/api/v1/config/liquidity-provider/symbols/export",
+   "tools": [
+    "export_lp_symbols",
+    "import_lp_symbols",
+    "update_lp_symbols"
+   ]
+  },
+  {
+   "method": "POST",
+   "path": "/api/v1/config/liquidity-provider/symbols/import",
+   "tools": [
+    "import_lp_symbols",
+    "update_lp_symbols"
+   ]
+  },
+  {
+   "method": "PUT",
+   "path": "/api/v1/config/liquidity-provider/trade-session/execution-timeout",
+   "tools": [
+    "set_lp_execution_timeouts"
+   ]
+  },
+  {
+   "method": "POST",
+   "path": "/api/v1/config/liquidity-provider/trade-session/execution-timeout/all",
+   "tools": [
+    "get_lp_execution_timeouts",
+    "import_lp_execution_timeouts",
+    "set_lp_execution_timeouts"
+   ]
+  },
+  {
+   "method": "POST",
+   "path": "/api/v1/config/liquidity-provider/trade-session/execution-timeout/export",
+   "tools": [
+    "export_lp_execution_timeouts"
+   ]
+  },
+  {
+   "method": "POST",
+   "path": "/api/v1/config/liquidity-provider/trade-session/execution-timeout/import",
+   "tools": [
+    "import_lp_execution_timeouts"
+   ]
+  },
+  {
+   "method": "DELETE",
+   "path": "/api/v1/config/liquidity-provider/{liquidityProviderId}",
+   "tools": [
+    "delete_liquidity_provider"
+   ]
+  },
+  {
+   "method": "POST",
+   "path": "/api/v1/config/matching-engine/all",
+   "tools": [
+    "delete_liquidity_provider",
+    "get_matching_engines"
+   ]
+  },
+  {
+   "method": "DELETE",
+   "path": "/api/v1/config/matching-engine/liquidity-pool/symbol/configuration",
+   "tools": [
+    "remove_liquidity_pool_symbol_configuration"
+   ]
+  },
+  {
+   "method": "POST",
+   "path": "/api/v1/config/matching-engine/liquidity-pool/symbol/configuration",
+   "tools": [
+    "apply_liquidity_pool_symbol_configuration"
+   ]
+  },
+  {
+   "method": "POST",
+   "path": "/api/v1/config/matching-engine/liquidity-pool/symbol/configuration/query",
+   "tools": [
+    "apply_liquidity_pool_symbol_configuration",
+    "delete_liquidity_provider",
+    "get_liquidity_pool_symbol_configuration",
+    "remove_liquidity_pool_symbol_configuration"
+   ]
+  },
+  {
+   "method": "POST",
+   "path": "/api/v1/config/matching-engine/statuses",
+   "tools": [
+    "get_matching_engine_statuses",
+    "get_matching_engines"
+   ]
+  },
+  {
+   "method": "POST",
+   "path": "/api/v1/config/operation/details",
+   "tools": [
+    "get_operation_details"
+   ]
+  },
+  {
+   "method": "POST",
+   "path": "/api/v1/config/operation/status",
+   "tools": [
+    "get_operation_status"
+   ]
+  },
+  {
+   "method": "POST",
+   "path": "/api/v1/config/symbol/details",
+   "tools": [
+    "get_symbol_details"
+   ]
+  },
+  {
+   "method": "POST",
+   "path": "/api/v1/config/symbol/export",
+   "tools": [
+    "delete_symbols",
+    "export_symbols",
+    "import_symbols",
+    "update_symbols"
+   ]
+  },
+  {
+   "method": "POST",
+   "path": "/api/v1/config/symbol/import",
+   "tools": [
+    "create_symbols",
+    "delete_symbols",
+    "import_symbols",
+    "update_symbols"
+   ]
+  },
+  {
+   "method": "POST",
+   "path": "/api/v1/config/symbol/search",
+   "tools": [
+    "create_symbols",
+    "delete_symbols",
+    "import_symbols",
+    "search_symbols",
+    "update_symbols"
+   ]
+  },
+  {
+   "method": "POST",
+   "path": "/api/v1/config/symbol/usage",
+   "tools": [
+    "delete_symbols",
+    "get_symbol_usage",
+    "import_symbols",
+    "remove_liquidity_pool_symbol_configuration",
+    "update_symbols"
+   ]
+  },
+  {
+   "method": "POST",
+   "path": "/api/v1/report/config/component",
+   "tools": [
+    "get_report_components"
+   ]
+  },
+  {
+   "method": "POST",
+   "path": "/api/v1/report/config/core-symbols",
+   "tools": [
+    "get_report_core_symbols"
+   ]
+  },
+  {
+   "method": "POST",
+   "path": "/api/v1/report/fix-message",
+   "tools": [
+    "get_fix_messages"
+   ]
+  },
+  {
+   "method": "POST",
+   "path": "/api/v1/report/maker/open-position",
+   "tools": [
+    "get_maker_open_positions"
+   ]
+  },
+  {
+   "method": "POST",
+   "path": "/api/v1/report/markouts",
+   "tools": [
+    "get_markouts_report"
+   ]
+  },
+  {
+   "method": "POST",
+   "path": "/api/v1/report/markouts/aggregated",
+   "tools": [
+    "get_markouts_aggregated"
+   ]
+  },
+  {
+   "method": "POST",
+   "path": "/api/v1/report/open-position",
+   "tools": [
+    "get_open_positions"
+   ]
+  },
+  {
+   "method": "POST",
+   "path": "/api/v1/report/order-blotter",
+   "tools": [
+    "get_order_blotter"
+   ]
+  },
+  {
+   "method": "POST",
+   "path": "/api/v1/report/regulatory/mifir",
+   "tools": [
+    "get_mifir_report"
+   ]
+  },
+  {
+   "method": "POST",
+   "path": "/api/v1/report/regulatory/mifir/trades",
+   "tools": [
+    "get_mifir_report"
+   ]
+  },
+  {
+   "method": "POST",
+   "path": "/api/v1/report/regulatory/mifir/users",
+   "tools": [
+    "get_mifir_report"
+   ]
+  },
+  {
+   "method": "POST",
+   "path": "/api/v1/report/ticks/maker/aggregated",
+   "tools": [
+    "get_maker_ticks_aggregated"
+   ]
+  },
+  {
+   "method": "POST",
+   "path": "/api/v1/report/ticks/maker/raw",
+   "tools": [
+    "get_maker_ticks_raw"
+   ]
+  },
+  {
+   "method": "POST",
+   "path": "/api/v1/report/trade-blotter",
+   "tools": [
+    "get_trade_blotter_rows"
+   ]
+  },
+  {
+   "method": "POST",
+   "path": "/api/v1/report/trade-blotter/execution",
+   "tools": [
+    "get_trade_blotter_execution"
+   ]
+  },
+  {
+   "method": "POST",
+   "path": "/api/v1/report/trade-execution",
+   "tools": [
+    "get_trade_execution_report"
+   ]
+  },
+  {
+   "method": "POST",
+   "path": "/api/v2/config/fix-session-set/profile/parameter/ask-markup",
+   "tools": [
+    "set_fix_session_set_structured_parameter"
+   ]
+  },
+  {
+   "method": "POST",
+   "path": "/api/v2/config/fix-session-set/profile/parameter/bid-markup",
+   "tools": [
+    "set_fix_session_set_structured_parameter"
+   ]
+  },
+  {
+   "method": "POST",
+   "path": "/api/v2/config/fix-session-set/profile/parameter/execution-delay",
+   "tools": [
+    "set_fix_session_set_structured_parameter"
+   ]
+  },
+  {
+   "method": "POST",
+   "path": "/api/v2/config/fix-session-set/profile/parameter/min-spread",
+   "tools": [
+    "set_fix_session_set_structured_parameter"
+   ]
+  },
+  {
+   "method": "POST",
+   "path": "/api/v2/config/fix-session/hedging",
+   "tools": [
+    "get_fix_session_hedging_v2",
+    "set_fix_session_hedging_v2"
+   ]
+  },
+  {
+   "method": "PUT",
+   "path": "/api/v2/config/fix-session/hedging",
+   "tools": [
+    "set_fix_session_hedging_v2"
+   ]
+  }
+ ]
+}

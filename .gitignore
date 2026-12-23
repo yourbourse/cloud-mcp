@@ -1,0 +1,30 @@
+# Real secrets — only .env.example (the template) is committed
+.env
+.env.*
+!.env.example
+# Certificates / private keys
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Generated / scratch artifacts
+tools.tmp.json
+# The Claude Desktop extension scripts/build_mcpb.py builds
+dist/
+*.mcpb
+*.xlsx
+*.nupkg
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+
+# `uv run` writes a lock in this folder; the .mcpb build writes its own (scripts/build_mcpb.py).
+uv.lock
+
+logs/

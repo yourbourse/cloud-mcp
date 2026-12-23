@@ -1,0 +1,51 @@
+[project]
+name = "cloud-mcp"
+version = "0.2.2"
+description = "MCP server for YourBourse Cloud API"
+readme = "README.md"
+license = "Apache-2.0"
+requires-python = ">=3.11"
+dependencies = [
+    # <2: mcp 2.x renamed FastMCP to MCPServer (mcp.server.fastmcp no longer imports),
+    # so an unpinned install breaks server.py at import. Move to 2.x as a change of its own.
+    # >=1.10: the first version whose `@mcp.tool` takes `title`, which every tool passes;
+    # an older one fails at import.
+    "mcp[cli]>=1.10.0,<2",
+    "httpx>=0.27.0",
+    # Excel import/export: the Cloud's floating-leverage (and other) /import endpoints
+    # take an .xlsx upload, not JSON. Reading/writing that sheet needs openpyxl.
+    "openpyxl>=3.1.0",
+    # Time zone data for the standard zoneinfo module: Windows has none of its own, and the
+    # schedule tool needs it to tell a one-run time the zone's clocks skip or repeat.
+    "tzdata>=2024.1",
+]
+
+[project.optional-dependencies]
+# Development only: `pip install -e ".[dev]"`. The server itself needs none of these.
+dev = [
+    "pytest>=8.0",
+    "ruff>=0.6",
+]
+
+[project.scripts]
+cloud-mcp = "server:mcp.run"
+
+[tool.setuptools]
+# The server is one module. Without this, setuptools' flat-layout discovery also finds
+# other folders (connector/, docs/) and refuses to install: "Multiple top-level packages".
+py-modules = ["server"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = [".", "tests"]
+markers = [
+    "contract_exempt: the test sends a request body that breaks the Cloud's spec on purpose",
+]
+
+[tool.ruff]
+target-version = "py311"
+
+[tool.ruff.lint]
+# Errors only for now: syntax errors and undefined names. server.py has never been
+# linted, so the wider rule sets come in once it is clean under them.
+select = ["E9", "F63", "F7", "F82"]

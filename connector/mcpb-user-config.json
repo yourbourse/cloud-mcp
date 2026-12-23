@@ -1,0 +1,20 @@
+{
+  "generatedBy": "scripts/gen_pat_article.py, from the PAT article snapshot; do not edit by hand",
+  "source": {
+    "article": "kba_5bnnm",
+    "title": "API Authentication",
+    "path": "/en/articles/8941954",
+    "updated": "2026-11-17",
+    "taken": "2026-11-18"
+  },
+  "userConfig": {
+    "YB_CLOUD_BASE_URL": {
+      "title": "Your Bourse Cloud address",
+      "description": "The address of the Your Bourse Cloud portal you log in to with your regular Your Bourse account, as your browser shows it. A path or a missing https:// is corrected for you; a typo is not. Check it before you save: Claude Desktop accepts any text here, and a wrong address shows up only when Claude first calls your Cloud — Claude then tells you what to fix. You can change it at any time in Settings → Desktop app → Extensions → Your Bourse Cloud: save, then turn the extension off and on."
+    },
+    "YB_CLOUD_PAT_TOKEN": {
+      "title": "Personal access token",
+      "description": "A personal access token (PAT) of your Your Bourse Cloud account. To issue one, log in to the portal, click your login email address in the top right corner, then Personal access tokens and Generate new token. Fill in Name, Roles and Expiration, click Generate and copy the token. Warning: You will not be able to see the generated token again after closing the page."
+    }
+  }
+}

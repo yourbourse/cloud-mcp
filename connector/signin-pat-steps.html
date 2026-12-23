@@ -1,0 +1,25 @@
+<section>
+<h2>Adding a new personal access token</h2>
+<p>The first step to granting access to the API is to obtain a Personal Access Token (PAT).</p>
+<ol>
+<li>To do this, log in to the Your Bourse Cloud using your regular Your Bourse account and click on your login email address in the top right corner of the screen.</li>
+<li>Then select the <strong>Personal access tokens</strong> menu item from the dropdown menu or navigate to <strong>User Management</strong> and click <strong>Manage</strong> next to the client.</li>
+<li>Next, click the <strong>Generate new token</strong> button located in the top right corner of the section.</li>
+<li>On the new page, the name, the roles and the expiration date should be specified:
+<ul>
+<li><strong>Name</strong>. Token name (letters, numbers and special characters are permitted).</li>
+<li><strong>Roles</strong>. The roles the token carries. The list shows only the roles your user holds. If the role you need is missing, it must first be given to your user: a user who may edit users opens <strong>User Management</strong>, clicks <strong>Manage</strong> next to your user, selects <strong>Modify roles</strong> and adds it. The role needs both the permissions and the components the token should reach, see the <a href="{kb_url}/en/articles/8427010">Role Management</a> article for more details. Type the first few letters of the role name and select the desired role(s) from the list.</li>
+<li><strong>Expiration</strong>. The date when the token expires.</li>
+</ul>
+</li>
+<li>Once this is done, click <strong>Generate</strong> and copy the token from the new page.</li>
+</ol>
+<p class="note"><strong>Warning</strong>: You will not be able to see the generated token again after closing the page.</p>
+<p class="note"><strong>Note</strong>: The token keeps the roles chosen when it was generated. A change inside one of those roles, to its permissions or components, reaches the token within about 10 minutes. A role given to your user later does not reach the token: to use that role, generate a new token with it.</p>
+</section>
+<section>
+<h2>Revoking a token</h2>
+<p>An entry for the created token will appear on the <strong>Personal access tokens</strong> page at the Your Bourse Cloud portal. To access this page, click on your login email address in the top right corner of the screen, then select the <strong>Personal access tokens</strong> menu item from the dropdown menu.</p>
+<p>To terminate a token before its expiration, click the <strong>Manage</strong> button in the corresponding row and select <strong>Revoke</strong>, then confirm the action in the pop-up dialog.</p>
+</section>
+<p class="source">From the knowledge base article <a href="{kb_url}/en/articles/8941954">API Authentication</a>.</p>
